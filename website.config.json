@@ -1,13 +1,13 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
+    "name": "AI美术提示词库",
+    "tagline": "海量专业AI绘画提示词",
+    "description": "专业的AI美术提示词库，帮助创作者更快捷地进行美术创作，已收录500+艺术风格提示词，涵盖20个专业类别，持续更新中...",
     "ogImage": "/og-image.png",
     "twitterHandle": "",
     "contact": {
       "email": "contact@example.com",
-      "company": "Your Company",
+      "company": "AI美术提示词库",
       "address": ""
     },
     "legal": {

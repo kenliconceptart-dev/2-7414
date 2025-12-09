@@ -1,0 +1,2206 @@
+{
+  "建筑": [
+    {
+      "cn": "古典建筑",
+      "en": "Classical Architecture"
+    },
+    {
+      "cn": "哥特建筑",
+      "en": "Gothic Architecture"
+    },
+    {
+      "cn": "文艺复兴建筑",
+      "en": "Renaissance Architecture"
+    },
+    {
+      "cn": "巴洛克建筑",
+      "en": "Baroque Architecture"
+    },
+    {
+      "cn": "洛可可建筑",
+      "en": "Rococo Architecture"
+    },
+    {
+      "cn": "现代主义",
+      "en": "Modernism"
+    },
+    {
+      "cn": "粗野主义",
+      "en": "Brutalism"
+    },
+    {
+      "cn": "后现代",
+      "en": "Postmodern"
+    },
+    {
+      "cn": "参数化",
+      "en": "Parametric"
+    },
+    {
+      "cn": "中式传统",
+      "en": "Traditional Chinese Architecture"
+    },
+    {
+      "cn": "日式枯山水",
+      "en": "Japanese Zen Garden"
+    },
+    {
+      "cn": "包豪斯建筑",
+      "en": "Bauhaus Architecture"
+    },
+    {
+      "cn": "国际主义",
+      "en": "International Style"
+    },
+    {
+      "cn": "高技派",
+      "en": "High-Tech Architecture"
+    },
+    {
+      "cn": "解构主义",
+      "en": "Deconstructivism"
+    },
+    {
+      "cn": "有机建筑",
+      "en": "Organic Architecture"
+    },
+    {
+      "cn": "未来主义建筑",
+      "en": "Futurist Architecture"
+    },
+    {
+      "cn": "生态建筑",
+      "en": "Sustainable Architecture"
+    },
+    {
+      "cn": "极简住宅",
+      "en": "Minimalist House"
+    },
+    {
+      "cn": "玻璃幕墙",
+      "en": "Glass Curtain Wall"
+    },
+    {
+      "cn": "混凝土美学",
+      "en": "Concrete Aesthetic"
+    },
+    {
+      "cn": "城市天际线",
+      "en": "City Skyline"
+    },
+    {
+      "cn": "概念建筑",
+      "en": "Conceptual Architecture"
+    },
+    {
+      "cn": "科幻建筑",
+      "en": "Sci-fi Architecture"
+    },
+    {
+      "cn": "废墟美学",
+      "en": "Ruins Aesthetic"
+    },
+    {
+      "cn": "地下建筑",
+      "en": "Underground Structure"
+    },
+    {
+      "cn": "空中花园",
+      "en": "Sky Garden"
+    },
+    {
+      "cn": "模块化建筑",
+      "en": "Modular Architecture"
+    },
+    {
+      "cn": "未来城市",
+      "en": "Future City"
+    },
+    {
+      "cn": "赛博都市",
+      "en": "Cyber City"
+    },
+    {
+      "cn": "垂直城市",
+      "en": "Vertical City"
+    },
+    {
+      "cn": "水下建筑",
+      "en": "Underwater Architecture"
+    },
+    {
+      "cn": "火星基地",
+      "en": "Mars Habitat"
+    }
+  ],
+  "传统绘画": [
+    {
+      "cn": "文艺复兴",
+      "en": "Renaissance"
+    },
+    {
+      "cn": "巴洛克",
+      "en": "Baroque"
+    },
+    {
+      "cn": "洛可可",
+      "en": "Rococo"
+    },
+    {
+      "cn": "浪漫主义",
+      "en": "Romanticism"
+    },
+    {
+      "cn": "印象派",
+      "en": "Impressionism"
+    },
+    {
+      "cn": "后印象派",
+      "en": "Post-impressionism"
+    },
+    {
+      "cn": "超现实主义",
+      "en": "Surrealism"
+    },
+    {
+      "cn": "新古典主义",
+      "en": "Neoclassicism"
+    },
+    {
+      "cn": "写实主义",
+      "en": "Realism"
+    },
+    {
+      "cn": "表现主义",
+      "en": "Expressionism"
+    },
+    {
+      "cn": "立体主义",
+      "en": "Cubism"
+    },
+    {
+      "cn": "野兽派",
+      "en": "Fauvism"
+    },
+    {
+      "cn": "达达主义",
+      "en": "Dada"
+    },
+    {
+      "cn": "抽象表现主义",
+      "en": "Abstract Expressionism"
+    },
+    {
+      "cn": "中国水墨",
+      "en": "Chinese Ink Wash"
+    },
+    {
+      "cn": "工笔",
+      "en": "Gongbi"
+    },
+    {
+      "cn": "泼墨",
+      "en": "Splash Ink"
+    },
+    {
+      "cn": "日本浮世绘",
+      "en": "Ukiyo-e"
+    },
+    {
+      "cn": "韩国民画",
+      "en": "Minhwa"
+    },
+    {
+      "cn": "油画",
+      "en": "Oil Painting"
+    },
+    {
+      "cn": "水彩",
+      "en": "Watercolor"
+    },
+    {
+      "cn": "粉彩",
+      "en": "Pastel"
+    },
+    {
+      "cn": "壁画",
+      "en": "Fresco"
+    },
+    {
+      "cn": "蛋彩画",
+      "en": "Tempera"
+    },
+    {
+      "cn": "丙烯",
+      "en": "Acrylic"
+    },
+    {
+      "cn": "木版画",
+      "en": "Woodblock Print"
+    },
+    {
+      "cn": "铜版画",
+      "en": "Engraving"
+    },
+    {
+      "cn": "点彩派",
+      "en": "Pointillism"
+    },
+    {
+      "cn": "象征主义",
+      "en": "Symbolism"
+    },
+    {
+      "cn": "巴比松画派",
+      "en": "Barbizon School"
+    },
+    {
+      "cn": "威尼斯画派",
+      "en": "Venetian School"
+    },
+    {
+      "cn": "荷兰黄金时代",
+      "en": "Dutch Golden Age"
+    },
+    {
+      "cn": "水墨人物",
+      "en": "Ink Figure Painting"
+    }
+  ],
+  "数字艺术": [
+    {
+      "cn": "电影感",
+      "en": "Cinematic"
+    },
+    {
+      "cn": "街拍",
+      "en": "Street"
+    },
+    {
+      "cn": "黑白",
+      "en": "Black & White"
+    },
+    {
+      "cn": "时尚摄影",
+      "en": "Fashion"
+    },
+    {
+      "cn": "AI 扩散风",
+      "en": "Diffusion Style"
+    },
+    {
+      "cn": "超现实主义",
+      "en": "Surrealism"
+    },
+    {
+      "cn": "抽象几何",
+      "en": "Abstract Geometric"
+    },
+    {
+      "cn": "数码拼贴",
+      "en": "Digital Collage"
+    },
+    {
+      "cn": "霓虹风",
+      "en": "Neon Aesthetic"
+    },
+    {
+      "cn": "全息风",
+      "en": "Holographic"
+    },
+    {
+      "cn": "合成波",
+      "en": "Synthwave"
+    },
+    {
+      "cn": "蒸汽波",
+      "en": "Vaporwave"
+    },
+    {
+      "cn": "低多边形",
+      "en": "Low Poly"
+    },
+    {
+      "cn": "像素艺术",
+      "en": "Pixel Art"
+    },
+    {
+      "cn": "赛博朋克",
+      "en": "Cyberpunk"
+    },
+    {
+      "cn": "未来主义",
+      "en": "Futurism"
+    },
+    {
+      "cn": "生物发光",
+      "en": "Bioluminescent"
+    },
+    {
+      "cn": "液态金属",
+      "en": "Liquid Metal"
+    },
+    {
+      "cn": "神经网络艺术",
+      "en": "Neural Network Art"
+    },
+    {
+      "cn": "生成艺术",
+      "en": "Generative Art"
+    },
+    {
+      "cn": "分形艺术",
+      "en": "Fractal Art"
+    },
+    {
+      "cn": "光绘",
+      "en": "Light Painting"
+    },
+    {
+      "cn": "全息投影",
+      "en": "Hologram Effect"
+    },
+    {
+      "cn": "赛博格美学",
+      "en": "Cyborg Aesthetic"
+    },
+    {
+      "cn": "数字油画",
+      "en": "Digital Oil Painting"
+    },
+    {
+      "cn": "3D 渲染",
+      "en": "3D Rendering"
+    },
+    {
+      "cn": "动态粒子",
+      "en": "Particle Motion"
+    },
+    {
+      "cn": "流体模拟",
+      "en": "Fluid Simulation"
+    }
+  ],
+  "插画": [
+    {
+      "cn": "高级定制",
+      "en": "Haute Couture"
+    },
+    {
+      "cn": "街头潮流",
+      "en": "Streetwear"
+    },
+    {
+      "cn": "前卫",
+      "en": "Avant-garde"
+    },
+    {
+      "cn": "哥特",
+      "en": "Gothic"
+    },
+    {
+      "cn": "朋克",
+      "en": "Punk"
+    },
+    {
+      "cn": "未来主义时尚",
+      "en": "Futuristic Fashion"
+    },
+    {
+      "cn": "极简",
+      "en": "Minimal"
+    },
+    {
+      "cn": "都市运动",
+      "en": "Urban Sport"
+    },
+    {
+      "cn": "复古",
+      "en": "Retro"
+    },
+    {
+      "cn": "维多利亚",
+      "en": "Victorian"
+    },
+    {
+      "cn": "和风",
+      "en": "Wafuku"
+    },
+    {
+      "cn": "中式汉服",
+      "en": "Hanfu"
+    },
+    {
+      "cn": "奇幻插画",
+      "en": "Fantasy Illustration"
+    },
+    {
+      "cn": "童话风",
+      "en": "Fairytale Style"
+    },
+    {
+      "cn": "蒸汽朋克插画",
+      "en": "Steampunk Illustration"
+    },
+    {
+      "cn": "童话绘本",
+      "en": "Children's Book Illustration"
+    },
+    {
+      "cn": "装饰艺术插画",
+      "en": "Art Deco Illustration"
+    },
+    {
+      "cn": "新艺术风格",
+      "en": "Art Nouveau"
+    },
+    {
+      "cn": "孟菲斯插画",
+      "en": "Memphis Illustration"
+    },
+    {
+      "cn": "扁平插画",
+      "en": "Flat Illustration"
+    },
+    {
+      "cn": "手绘水彩插画",
+      "en": "Hand-painted Watercolor"
+    },
+    {
+      "cn": "矢量插画",
+      "en": "Vector Illustration"
+    },
+    {
+      "cn": "涂鸦插画",
+      "en": "Graffiti Illustration"
+    },
+    {
+      "cn": "科幻角色设计",
+      "en": "Sci-fi Character Design"
+    },
+    {
+      "cn": "日式厚涂",
+      "en": "Japanese Thick Painting"
+    },
+    {
+      "cn": "美式漫画",
+      "en": "American Comic"
+    },
+    {
+      "cn": "卡通渲染",
+      "en": "Toon Shading"
+    },
+    {
+      "cn": "极繁主义",
+      "en": "Maximalism"
+    },
+    {
+      "cn": "超现实插画",
+      "en": "Surreal Illustration"
+    },
+    {
+      "cn": "赛博格人像",
+      "en": "Cyborg Portrait"
+    },
+    {
+      "cn": "生物朋克插画",
+      "en": "Biopunk Illustration"
+    },
+    {
+      "cn": "末日幻想",
+      "en": "Post-apocalyptic Illustration"
+    },
+    {
+      "cn": "童话暗黑风",
+      "en": "Dark Fairytale"
+    }
+  ],
+  "平面设计": [
+    {
+      "cn": "包豪斯",
+      "en": "Bauhaus"
+    },
+    {
+      "cn": "Swiss Style",
+      "en": "Swiss Style"
+    },
+    {
+      "cn": "粗野主义平面",
+      "en": "Brutalist Graphic"
+    },
+    {
+      "cn": "极简 Minimal",
+      "en": "Minimal"
+    },
+    {
+      "cn": "拼贴",
+      "en": "Collage"
+    },
+    {
+      "cn": "手绘手账",
+      "en": "Hand-drawn Sketch"
+    },
+    {
+      "cn": "复古广告",
+      "en": "Retro Poster"
+    },
+    {
+      "cn": "商业海报",
+      "en": "Commercial Poster"
+    },
+    {
+      "cn": "孟菲斯风格",
+      "en": "Memphis Design"
+    },
+    {
+      "cn": "故障艺术",
+      "en": "Glitch Art"
+    },
+    {
+      "cn": "霓虹排版",
+      "en": "Neon Typography"
+    },
+    {
+      "cn": "未来主义排版",
+      "en": "Futuristic Typography"
+    },
+    {
+      "cn": "等距插画",
+      "en": "Isometric Illustration"
+    },
+    {
+      "cn": "像素图形",
+      "en": "Pixel Graphics"
+    },
+    {
+      "cn": "酸性设计",
+      "en": "Acid Graphics"
+    },
+    {
+      "cn": "超现实平面",
+      "en": "Surreal Graphic"
+    },
+    {
+      "cn": "复古未来主义",
+      "en": "Retro-futurism"
+    },
+    {
+      "cn": "动态图形",
+      "en": "Motion Graphics Style"
+    },
+    {
+      "cn": "信息图风格",
+      "en": "Infographic Style"
+    },
+    {
+      "cn": "品牌视觉",
+      "en": "Branding Aesthetic"
+    },
+    {
+      "cn": "杂志排版",
+      "en": "Editorial Layout"
+    },
+    {
+      "cn": "手写体设计",
+      "en": "Hand-lettering"
+    },
+    {
+      "cn": "几何构成",
+      "en": "Geometric Composition"
+    },
+    {
+      "cn": "负空间设计",
+      "en": "Negative Space"
+    },
+    {
+      "cn": "单色设计",
+      "en": "Monochrome Design"
+    },
+    {
+      "cn": "高饱和配色",
+      "en": "High-saturation Palette"
+    },
+    {
+      "cn": "抽象矢量",
+      "en": "Abstract Vector"
+    },
+    {
+      "cn": "复古科技",
+      "en": "Retro Tech"
+    },
+    {
+      "cn": "赛博朋克UI",
+      "en": "Cyberpunk UI"
+    },
+    {
+      "cn": "未来字体",
+      "en": "Futuristic Font"
+    },
+    {
+      "cn": "极简图标",
+      "en": "Minimal Icon Set"
+    },
+    {
+      "cn": "数字海报",
+      "en": "Digital Poster"
+    },
+    {
+      "cn": "概念排版",
+      "en": "Conceptual Typography"
+    }
+  ],
+  "摄影": [
+    {
+      "cn": "纪实",
+      "en": "Documentary"
+    },
+    {
+      "cn": "街拍",
+      "en": "Street Photography"
+    },
+    {
+      "cn": "人像",
+      "en": "Portrait"
+    },
+    {
+      "cn": "电影感",
+      "en": "Cinematic"
+    },
+    {
+      "cn": "黑白",
+      "en": "Black & White"
+    },
+    {
+      "cn": "胶片",
+      "en": "Film"
+    },
+    {
+      "cn": "时尚摄影",
+      "en": "Fashion"
+    },
+    {
+      "cn": "工业摄影",
+      "en": "Industrial"
+    },
+    {
+      "cn": "建筑摄影",
+      "en": "Architectural"
+    },
+    {
+      "cn": "航拍",
+      "en": "Aerial"
+    },
+    {
+      "cn": "微距",
+      "en": "Macro"
+    },
+    {
+      "cn": "极简摄影",
+      "en": "Minimalist"
+    },
+    {
+      "cn": "夜景",
+      "en": "Nightscape"
+    },
+    {
+      "cn": "自然光人像",
+      "en": "Natural Light Portrait"
+    },
+    {
+      "cn": "高对比度",
+      "en": "High Contrast"
+    },
+    {
+      "cn": "柔焦",
+      "en": "Soft Focus"
+    },
+    {
+      "cn": "动态模糊",
+      "en": "Motion Blur"
+    },
+    {
+      "cn": "长曝光",
+      "en": "Long Exposure"
+    },
+    {
+      "cn": "宝丽来",
+      "en": "Polaroid"
+    },
+    {
+      "cn": "Lo-fi 胶片",
+      "en": "Lo-fi Film"
+    },
+    {
+      "cn": "黄金时刻",
+      "en": "Golden Hour"
+    },
+    {
+      "cn": "阴天氛围",
+      "en": "Overcast Mood"
+    },
+    {
+      "cn": "都市夜景",
+      "en": "Urban Nightscape"
+    },
+    {
+      "cn": "肖像特写",
+      "en": "Close-up Portrait"
+    },
+    {
+      "cn": "环境人像",
+      "en": "Environmental Portrait"
+    },
+    {
+      "cn": "运动抓拍",
+      "en": "Action Shot"
+    },
+    {
+      "cn": "静物摄影",
+      "en": "Still Life"
+    },
+    {
+      "cn": "美食摄影",
+      "en": "Food Photography"
+    },
+    {
+      "cn": "水下摄影",
+      "en": "Underwater"
+    },
+    {
+      "cn": "红外摄影",
+      "en": "Infrared"
+    },
+    {
+      "cn": "柔光人像",
+      "en": "Soft Lighting Portrait"
+    },
+    {
+      "cn": "硬光肖像",
+      "en": "Hard Light Portrait"
+    },
+    {
+      "cn": "街头纪实",
+      "en": "Street Documentary"
+    }
+  ],
+  "动画": [
+    {
+      "cn": "日式",
+      "en": "Anime"
+    },
+    {
+      "cn": "美式卡通",
+      "en": "Cartoon"
+    },
+    {
+      "cn": "2D",
+      "en": "2D Hand-drawn"
+    },
+    {
+      "cn": "3D",
+      "en": "3D Animation"
+    },
+    {
+      "cn": "超写实",
+      "en": "Hyperrealistic"
+    },
+    {
+      "cn": "低帧动漫",
+      "en": "Low FPS Anime"
+    },
+    {
+      "cn": "粘土动画",
+      "en": "Claymation"
+    },
+    {
+      "cn": "赛璐璐",
+      "en": "Cel Shading"
+    },
+    {
+      "cn": "Vaporwave Anime",
+      "en": "Vaporwave Anime"
+    },
+    {
+      "cn": "迪士尼风格",
+      "en": "Disney Style"
+    },
+    {
+      "cn": "皮克斯风格",
+      "en": "Pixar Style"
+    },
+    {
+      "cn": "宫崎骏风",
+      "en": "Miyazaki Style"
+    },
+    {
+      "cn": "新海诚风",
+      "en": "Makoto Shinkai Style"
+    },
+    {
+      "cn": "定格动画",
+      "en": "Stop Motion"
+    },
+    {
+      "cn": "Flash 动画",
+      "en": "Flash Animation"
+    },
+    {
+      "cn": "极简动画",
+      "en": "Minimal Animation"
+    },
+    {
+      "cn": "抽象动画",
+      "en": "Abstract Animation"
+    },
+    {
+      "cn": "故障动画",
+      "en": "Glitch Animation"
+    },
+    {
+      "cn": "蒸汽朋克动画",
+      "en": "Steampunk Animation"
+    },
+    {
+      "cn": "赛博朋克动画",
+      "en": "Cyberpunk Animation"
+    },
+    {
+      "cn": "水墨动画",
+      "en": "Ink Wash Animation"
+    },
+    {
+      "cn": "剪纸动画",
+      "en": "Paper Cut Animation"
+    },
+    {
+      "cn": "矢量动画",
+      "en": "Vector Animation"
+    },
+    {
+      "cn": "复古卡通",
+      "en": "Retro Cartoon"
+    },
+    {
+      "cn": "超现实动画",
+      "en": "Surreal Animation"
+    },
+    {
+      "cn": "恐怖动画",
+      "en": "Horror Animation"
+    },
+    {
+      "cn": "儿童动画",
+      "en": "Kids Animation"
+    },
+    {
+      "cn": "实验动画",
+      "en": "Experimental Animation"
+    },
+    {
+      "cn": "2.5D 动画",
+      "en": "2.5D Animation"
+    },
+    {
+      "cn": "动态漫画",
+      "en": "Motion Comic"
+    }
+  ],
+  "工业设计": [
+    {
+      "cn": "极简工业",
+      "en": "Minimal Industrial"
+    },
+    {
+      "cn": "科技未来",
+      "en": "Future-tech"
+    },
+    {
+      "cn": "北欧工业",
+      "en": "Nordic"
+    },
+    {
+      "cn": "日式工业",
+      "en": "Muji style"
+    },
+    {
+      "cn": "赛博朋克工业",
+      "en": "Cyberpunk Industrial"
+    },
+    {
+      "cn": "白物件",
+      "en": "White-object aesthetic"
+    },
+    {
+      "cn": "仿生设计",
+      "en": "Bionic"
+    },
+    {
+      "cn": "工业粗犷",
+      "en": "Industrial Raw"
+    },
+    {
+      "cn": "复古机械",
+      "en": "Retro Mechanical"
+    },
+    {
+      "cn": "模块化设计",
+      "en": "Modular Design"
+    },
+    {
+      "cn": "可持续设计",
+      "en": "Sustainable Design"
+    },
+    {
+      "cn": "智能穿戴",
+      "en": "Smart Wearables"
+    },
+    {
+      "cn": "医疗设备",
+      "en": "Medical Device"
+    },
+    {
+      "cn": "交通工具",
+      "en": "Vehicle Design"
+    },
+    {
+      "cn": "消费电子",
+      "en": "Consumer Electronics"
+    },
+    {
+      "cn": "家具设计",
+      "en": "Furniture Design"
+    },
+    {
+      "cn": "灯具设计",
+      "en": "Lighting Design"
+    },
+    {
+      "cn": "厨房用具",
+      "en": "Kitchenware"
+    },
+    {
+      "cn": "户外装备",
+      "en": "Outdoor Gear"
+    },
+    {
+      "cn": "运动器材",
+      "en": "Sports Equipment"
+    },
+    {
+      "cn": "极简家电",
+      "en": "Minimalist Appliances"
+    },
+    {
+      "cn": "未来座舱",
+      "en": "Future Cockpit"
+    },
+    {
+      "cn": "机器人设计",
+      "en": "Robot Design"
+    },
+    {
+      "cn": "无人机造型",
+      "en": "Drone Design"
+    },
+    {
+      "cn": "可穿戴设备",
+      "en": "Wearable Tech"
+    },
+    {
+      "cn": "生物整合设计",
+      "en": "Bio-integrated"
+    },
+    {
+      "cn": "参数化产品",
+      "en": "Parametric Product"
+    },
+    {
+      "cn": "透明材质",
+      "en": "Transparent Material"
+    },
+    {
+      "cn": "金属拉丝",
+      "en": "Brushed Metal"
+    },
+    {
+      "cn": "磨砂质感",
+      "en": "Matte Finish"
+    }
+  ],
+  "景观 / 城市设计": [
+    {
+      "cn": "中式园林",
+      "en": "Chinese Garden"
+    },
+    {
+      "cn": "日式枯山水",
+      "en": "Japanese Zen Garden"
+    },
+    {
+      "cn": "现代景观",
+      "en": "Minimalist Landscape"
+    },
+    {
+      "cn": "野性花园",
+      "en": "Wild Garden"
+    },
+    {
+      "cn": "北欧景观",
+      "en": "Nordic Landscape"
+    },
+    {
+      "cn": "城市未来感",
+      "en": "Urban Futurism"
+    },
+    {
+      "cn": "乡村田园",
+      "en": "Cottagecore"
+    },
+    {
+      "cn": "屋顶花园",
+      "en": "Rooftop Garden"
+    },
+    {
+      "cn": "垂直绿化",
+      "en": "Vertical Greening"
+    },
+    {
+      "cn": "沙漠景观",
+      "en": "Desert Landscape"
+    },
+    {
+      "cn": "热带雨林",
+      "en": "Tropical Rainforest"
+    },
+    {
+      "cn": "极简庭院",
+      "en": "Minimal Courtyard"
+    },
+    {
+      "cn": "水景设计",
+      "en": "Water Feature Design"
+    },
+    {
+      "cn": "灯光景观",
+      "en": "Landscape Lighting"
+    },
+    {
+      "cn": "工业遗址改造",
+      "en": "Industrial Ruins Redevelopment"
+    },
+    {
+      "cn": "生态湿地",
+      "en": "Ecological Wetland"
+    },
+    {
+      "cn": "城市广场",
+      "en": "Urban Plaza"
+    },
+    {
+      "cn": "滨水空间",
+      "en": "Waterfront Space"
+    },
+    {
+      "cn": "口袋公园",
+      "en": "Pocket Park"
+    },
+    {
+      "cn": "智慧景观",
+      "en": "Smart Landscape"
+    },
+    {
+      "cn": "赛博城市",
+      "en": "Cyber City"
+    },
+    {
+      "cn": "末日废土",
+      "en": "Post-apocalyptic Wasteland"
+    },
+    {
+      "cn": "空中城市",
+      "en": "Floating City"
+    },
+    {
+      "cn": "地下城市",
+      "en": "Underground City"
+    },
+    {
+      "cn": "未来公园",
+      "en": "Future Park"
+    },
+    {
+      "cn": "月球基地",
+      "en": "Lunar Base"
+    },
+    {
+      "cn": "火星殖民地",
+      "en": "Mars Colony"
+    },
+    {
+      "cn": "生态村落",
+      "en": "Eco Village"
+    },
+    {
+      "cn": "未来农业",
+      "en": "Future Farming"
+    }
+  ],
+  "材质表现": [
+    {
+      "cn": "金属",
+      "en": "Metal"
+    },
+    {
+      "cn": "玻璃",
+      "en": "Glass"
+    },
+    {
+      "cn": "织物",
+      "en": "Fabric"
+    },
+    {
+      "cn": "皮肤",
+      "en": "Skin"
+    },
+    {
+      "cn": "木材",
+      "en": "Wood"
+    },
+    {
+      "cn": "岩石",
+      "en": "Rock"
+    },
+    {
+      "cn": "冰",
+      "en": "Ice"
+    },
+    {
+      "cn": "火",
+      "en": "Fire"
+    },
+    {
+      "cn": "水",
+      "en": "Water"
+    },
+    {
+      "cn": "砂砾",
+      "en": "Sand"
+    },
+    {
+      "cn": "雾",
+      "en": "Fog"
+    },
+    {
+      "cn": "血",
+      "en": "Blood"
+    },
+    {
+      "cn": "油",
+      "en": "Oil"
+    },
+    {
+      "cn": "毛发",
+      "en": "Fur"
+    },
+    {
+      "cn": "粘液",
+      "en": "Slime"
+    },
+    {
+      "cn": "云",
+      "en": "Cloud"
+    },
+    {
+      "cn": "雾",
+      "en": "Fog"
+    },
+    {
+      "cn": "血",
+      "en": "Blood"
+    },
+    {
+      "cn": "油",
+      "en": "Oil"
+    },
+    {
+      "cn": "粘液",
+      "en": "Slime"
+    }
+  ],
+  "未来科幻": [
+    {
+      "cn": "赛博朋克",
+      "en": "Cyberpunk"
+    },
+    {
+      "cn": "太空歌剧",
+      "en": "Space Opera"
+    },
+    {
+      "cn": "星际旅行",
+      "en": "Interstellar"
+    },
+    {
+      "cn": "火星殖民",
+      "en": "Mars Colony"
+    },
+    {
+      "cn": "末日废土",
+      "en": "Post-apocalyptic"
+    },
+    {
+      "cn": "AI 乌托邦",
+      "en": "AI Utopia"
+    },
+    {
+      "cn": "外星生态",
+      "en": "Alien Ecosystem"
+    },
+    {
+      "cn": "时间旅行",
+      "en": "Time Travel"
+    },
+    {
+      "cn": "纳米科技",
+      "en": "Nanotech"
+    },
+    {
+      "cn": "量子未来",
+      "en": "Quantum Future"
+    },
+    {
+      "cn": "意识上传",
+      "en": "Mind Upload"
+    },
+    {
+      "cn": "星际舰队",
+      "en": "Starfleet"
+    },
+    {
+      "cn": "外星城市",
+      "en": "Alien City"
+    },
+    {
+      "cn": "星际贸易",
+      "en": "Interstellar Trade"
+    },
+    {
+      "cn": "未来宗教",
+      "en": "Future Religion"
+    },
+    {
+      "cn": "后人类",
+      "en": "Posthuman"
+    },
+    {
+      "cn": "意识上传",
+      "en": "Mind Upload"
+    },
+    {
+      "cn": "星际贸易",
+      "en": "Interstellar Trade"
+    },
+    {
+      "cn": "银河议会",
+      "en": "Galactic Council"
+    },
+    {
+      "cn": "未来宗教",
+      "en": "Future Religion"
+    }
+  ],
+  "奇幻神话": [
+    {
+      "cn": "龙",
+      "en": "Dragon"
+    },
+    {
+      "cn": "精灵",
+      "en": "Elf"
+    },
+    {
+      "cn": "巫师",
+      "en": "Wizard"
+    },
+    {
+      "cn": "兽人",
+      "en": "Orc"
+    },
+    {
+      "cn": "天使",
+      "en": "Angel"
+    },
+    {
+      "cn": "恶魔",
+      "en": "Demon"
+    },
+    {
+      "cn": "凤凰",
+      "en": "Phoenix"
+    },
+    {
+      "cn": "巨魔",
+      "en": "Troll"
+    },
+    {
+      "cn": "美人鱼",
+      "en": "Mermaid"
+    },
+    {
+      "cn": "九尾狐",
+      "en": "Kitsune"
+    },
+    {
+      "cn": "地精",
+      "en": "Goblin"
+    },
+    {
+      "cn": "吸血鬼领主",
+      "en": "Vampire Lord"
+    },
+    {
+      "cn": "中国龙",
+      "en": "Chinese Dragon"
+    },
+    {
+      "cn": "北欧神话",
+      "en": "Norse Myth"
+    },
+    {
+      "cn": "埃及神祇",
+      "en": "Egyptian God"
+    },
+    {
+      "cn": "凯尔特神祇",
+      "en": "Celtic Deity"
+    },
+    {
+      "cn": "日本妖怪",
+      "en": "Yokai"
+    },
+    {
+      "cn": "中国神兽",
+      "en": "Chinese Mythical Beast"
+    },
+    {
+      "cn": "印度神祇",
+      "en": "Hindu Deity"
+    },
+    {
+      "cn": "凯尔特神祇",
+      "en": "Celtic Deity"
+    }
+  ],
+  "地域文化": [
+    {
+      "cn": "非洲",
+      "en": "African"
+    },
+    {
+      "cn": "中东",
+      "en": "Middle Eastern"
+    },
+    {
+      "cn": "日本",
+      "en": "Japanese"
+    },
+    {
+      "cn": "北欧",
+      "en": "Nordic"
+    },
+    {
+      "cn": "拉美",
+      "en": "Latin American"
+    },
+    {
+      "cn": "印度",
+      "en": "Indian"
+    },
+    {
+      "cn": "波利尼西亚",
+      "en": "Polynesian"
+    },
+    {
+      "cn": "斯拉夫",
+      "en": "Slavic"
+    },
+    {
+      "cn": "凯尔特",
+      "en": "Celtic"
+    },
+    {
+      "cn": "波斯",
+      "en": "Persian"
+    },
+    {
+      "cn": "埃及",
+      "en": "Egyptian"
+    },
+    {
+      "cn": "蒙古",
+      "en": "Mongolian"
+    },
+    {
+      "cn": "玛雅",
+      "en": "Mayan"
+    },
+    {
+      "cn": "阿拉伯",
+      "en": "Arabic"
+    },
+    {
+      "cn": "俄罗斯",
+      "en": "Russian"
+    },
+    {
+      "cn": "东南亚",
+      "en": "Southeast Asian"
+    },
+    {
+      "cn": "大洋洲",
+      "en": "Oceanic"
+    },
+    {
+      "cn": "希腊",
+      "en": "Greek"
+    },
+    {
+      "cn": "非洲面具",
+      "en": "African Mask"
+    },
+    {
+      "cn": "东南亚",
+      "en": "Southeast Asian"
+    }
+  ],
+  "时尚服饰": [
+    {
+      "cn": "高级定制",
+      "en": "Haute Couture"
+    },
+    {
+      "cn": "街头潮流",
+      "en": "Streetwear"
+    },
+    {
+      "cn": "未来主义",
+      "en": "Futurism"
+    },
+    {
+      "cn": "哥特",
+      "en": "Gothic"
+    },
+    {
+      "cn": "朋克",
+      "en": "Punk"
+    },
+    {
+      "cn": "婚纱",
+      "en": "Bridal"
+    },
+    {
+      "cn": "旗袍",
+      "en": "Qipao"
+    },
+    {
+      "cn": "和服",
+      "en": "Kimono"
+    },
+    {
+      "cn": "民族服饰",
+      "en": "Ethnic Wear"
+    },
+    {
+      "cn": "面料材质",
+      "en": "Fabric Texture"
+    },
+    {
+      "cn": "配饰",
+      "en": "Accessories"
+    },
+    {
+      "cn": "高定礼服",
+      "en": "Couture Gown"
+    },
+    {
+      "cn": "运动鞋",
+      "en": "Sneakers"
+    },
+    {
+      "cn": "潮流趋势",
+      "en": "Trend Forecast"
+    },
+    {
+      "cn": "时尚配色",
+      "en": "Color Palette"
+    },
+    {
+      "cn": "高街时尚",
+      "en": "High Street"
+    },
+    {
+      "cn": "时尚摄影",
+      "en": "Fashion Shoot"
+    },
+    {
+      "cn": "面料材质",
+      "en": "Fabric Texture"
+    },
+    {
+      "cn": "高街时尚",
+      "en": "High Street"
+    },
+    {
+      "cn": "时尚摄影",
+      "en": "Fashion Shoot"
+    }
+  ],
+  "自然生物": [
+    {
+      "cn": "狮子",
+      "en": "Lion"
+    },
+    {
+      "cn": "鲸鱼",
+      "en": "Whale"
+    },
+    {
+      "cn": "蝴蝶",
+      "en": "Butterfly"
+    },
+    {
+      "cn": "珊瑚",
+      "en": "Coral"
+    },
+    {
+      "cn": "菌类",
+      "en": "Fungi"
+    },
+    {
+      "cn": "苔藓",
+      "en": "Moss"
+    },
+    {
+      "cn": "沙漠植物",
+      "en": "Desert Flora"
+    },
+    {
+      "cn": "昆虫",
+      "en": "Insect"
+    },
+    {
+      "cn": "海洋生物",
+      "en": "Marine Life"
+    },
+    {
+      "cn": "鸟类",
+      "en": "Bird"
+    },
+    {
+      "cn": "微生物",
+      "en": "Microbe"
+    },
+    {
+      "cn": "植物根系",
+      "en": "Root System"
+    },
+    {
+      "cn": "真菌网络",
+      "en": "Mycelium"
+    },
+    {
+      "cn": "草原",
+      "en": "Savanna"
+    },
+    {
+      "cn": "极地",
+      "en": "Polar"
+    },
+    {
+      "cn": "珊瑚礁",
+      "en": "Coral Reef"
+    },
+    {
+      "cn": "森林",
+      "en": "Forest"
+    },
+    {
+      "cn": "草原",
+      "en": "Savanna"
+    },
+    {
+      "cn": "极地",
+      "en": "Polar"
+    },
+    {
+      "cn": "珊瑚礁",
+      "en": "Coral Reef"
+    },
+    {
+      "cn": "极地",
+      "en": "Polar"
+    },
+    {
+      "cn": "珊瑚礁",
+      "en": "Coral Reef"
+    },
+    {
+      "cn": "草原",
+      "en": "Savanna"
+    },
+    {
+      "cn": "森林",
+      "en": "Forest"
+    },
+    {
+      "cn": "极地",
+      "en": "Polar"
+    },
+    {
+      "cn": "珊瑚礁",
+      "en": "Coral Reef"
+    },
+    {
+      "cn": "草原",
+      "en": "Savanna"
+    },
+    {
+      "cn": "森林",
+      "en": "Forest"
+    }
+  ],
+  "实验抽象": [
+    {
+      "cn": "流体",
+      "en": "Fluid"
+    },
+    {
+      "cn": "分形",
+      "en": "Fractal"
+    },
+    {
+      "cn": "噪声",
+      "en": "Noise"
+    },
+    {
+      "cn": "粒子",
+      "en": "Particle"
+    },
+    {
+      "cn": "光流",
+      "en": "Light Flow"
+    },
+    {
+      "cn": "算法",
+      "en": "Algorithmic"
+    },
+    {
+      "cn": "混沌",
+      "en": "Chaos"
+    },
+    {
+      "cn": "随机",
+      "en": "Random"
+    },
+    {
+      "cn": "变形",
+      "en": "Morph"
+    },
+    {
+      "cn": "拓扑",
+      "en": "Topological"
+    },
+    {
+      "cn": "声波",
+      "en": "Soundwave"
+    },
+    {
+      "cn": "磁场",
+      "en": "Magnetic Field"
+    },
+    {
+      "cn": "数据雕塑",
+      "en": "Data Sculpture"
+    },
+    {
+      "cn": "神经网络",
+      "en": "Neural Art"
+    },
+    {
+      "cn": "生物形态",
+      "en": "Biomorphism"
+    },
+    {
+      "cn": "算法生成",
+      "en": "Algorithmic Generation"
+    },
+    {
+      "cn": "混沌理论",
+      "en": "Chaos Theory"
+    },
+    {
+      "cn": "神经网络",
+      "en": "Neural Art"
+    },
+    {
+      "cn": "生物形态",
+      "en": "Biomorphism"
+    },
+    {
+      "cn": "算法生成",
+      "en": "Algorithmic Generation"
+    },
+    {
+      "cn": "数据雕塑",
+      "en": "Data Sculpture"
+    },
+    {
+      "cn": "生物形态",
+      "en": "Biomorphism"
+    },
+    {
+      "cn": "算法生成",
+      "en": "Algorithmic Generation"
+    },
+    {
+      "cn": "混沌理论",
+      "en": "Chaos Theory"
+    },
+    {
+      "cn": "数据雕塑",
+      "en": "Data Sculpture"
+    },
+    {
+      "cn": "生物形态",
+      "en": "Biomorphism"
+    },
+    {
+      "cn": "算法生成",
+      "en": "Algorithmic Generation"
+    },
+    {
+      "cn": "混沌理论",
+      "en": "Chaos Theory"
+    }
+  ],
+  "影视语言": [
+    {
+      "cn": "黑色电影",
+      "en": "Film Noir"
+    },
+    {
+      "cn": "王家卫风格",
+      "en": "Wong Kar-wai"
+    },
+    {
+      "cn": "诺兰风格",
+      "en": "Nolan"
+    },
+    {
+      "cn": "塔可夫斯基",
+      "en": "Tarkovsky"
+    },
+    {
+      "cn": "西部片",
+      "en": "Western"
+    },
+    {
+      "cn": "恐怖片",
+      "en": "Horror"
+    },
+    {
+      "cn": "科幻片",
+      "en": "Sci-fi"
+    },
+    {
+      "cn": "动画电影",
+      "en": "Animated Film"
+    },
+    {
+      "cn": "纪录片",
+      "en": "Documentary"
+    },
+    {
+      "cn": "歌舞片",
+      "en": "Musical"
+    },
+    {
+      "cn": "黑色电影打光",
+      "en": "Noir Lighting"
+    },
+    {
+      "cn": "黄金时刻电影",
+      "en": "Golden Hour Film"
+    },
+    {
+      "cn": "手持摄影",
+      "en": "Handheld"
+    },
+    {
+      "cn": "跳切",
+      "en": "Jump Cut"
+    },
+    {
+      "cn": "慢动作",
+      "en": "Slow Motion"
+    },
+    {
+      "cn": "高速摄影",
+      "en": "High-speed"
+    },
+    {
+      "cn": "鱼眼镜头",
+      "en": "Fisheye"
+    },
+    {
+      "cn": "广角镜头",
+      "en": "Wide Angle"
+    },
+    {
+      "cn": "稳定镜头",
+      "en": "Steadicam"
+    },
+    {
+      "cn": "跳切",
+      "en": "Jump Cut"
+    },
+    {
+      "cn": "高速摄影",
+      "en": "High-speed"
+    },
+    {
+      "cn": "鱼眼镜头",
+      "en": "Fisheye"
+    },
+    {
+      "cn": "广角镜头",
+      "en": "Wide Angle"
+    },
+    {
+      "cn": "稳定镜头",
+      "en": "Steadicam"
+    },
+    {
+      "cn": "跳切",
+      "en": "Jump Cut"
+    },
+    {
+      "cn": "慢动作",
+      "en": "Slow Motion"
+    },
+    {
+      "cn": "高速摄影",
+      "en": "High-speed"
+    },
+    {
+      "cn": "鱼眼镜头",
+      "en": "Fisheye"
+    }
+  ],
+  "游戏美术": [
+    {
+      "cn": "8-bit",
+      "en": "8-bit"
+    },
+    {
+      "cn": "16-bit",
+      "en": "16-bit"
+    },
+    {
+      "cn": "像素风",
+      "en": "Pixel Art"
+    },
+    {
+      "cn": "等距游戏",
+      "en": "Isometric"
+    },
+    {
+      "cn": "RPG 风格",
+      "en": "RPG"
+    },
+    {
+      "cn": "赛博朋克游戏",
+      "en": "Cyberpunk Game"
+    },
+    {
+      "cn": "像素角色",
+      "en": "Pixel Character"
+    },
+    {
+      "cn": "低多边形游戏",
+      "en": "Low Poly Game"
+    },
+    {
+      "cn": "游戏 UI",
+      "en": "Game UI"
+    },
+    {
+      "cn": "复古游戏",
+      "en": "Retro Game"
+    },
+    {
+      "cn": "像素场景",
+      "en": "Pixel Scene"
+    },
+    {
+      "cn": "2D 平台游戏",
+      "en": "2D Platformer"
+    },
+    {
+      "cn": "游戏贴图",
+      "en": "Game Texture"
+    },
+    {
+      "cn": "独立游戏",
+      "en": "Indie Game"
+    },
+    {
+      "cn": "VR 游戏",
+      "en": "VR Game"
+    },
+    {
+      "cn": "AR 游戏",
+      "en": "AR Game"
+    },
+    {
+      "cn": "游戏图标",
+      "en": "Game Icon"
+    },
+    {
+      "cn": "复古像素",
+      "en": "Retro Pixel"
+    },
+    {
+      "cn": "VR 游戏",
+      "en": "VR Game"
+    },
+    {
+      "cn": "AR 游戏",
+      "en": "AR Game"
+    },
+    {
+      "cn": "VR 游戏",
+      "en": "VR Game"
+    },
+    {
+      "cn": "游戏图标",
+      "en": "Game Icon"
+    },
+    {
+      "cn": "复古像素",
+      "en": "Retro Pixel"
+    },
+    {
+      "cn": "VR 游戏",
+      "en": "VR Game"
+    },
+    {
+      "cn": "AR 游戏",
+      "en": "AR Game"
+    },
+    {
+      "cn": "独立游戏",
+      "en": "Indie Game"
+    },
+    {
+      "cn": "VR 游戏",
+      "en": "VR Game"
+    },
+    {
+      "cn": "游戏图标",
+      "en": "Game Icon"
+    }
+  ],
+  "氛围情绪": [
+    {
+      "cn": "孤独",
+      "en": "Loneliness"
+    },
+    {
+      "cn": "温暖",
+      "en": "Warmth"
+    },
+    {
+      "cn": "恐怖",
+      "en": "Horror"
+    },
+    {
+      "cn": "梦幻",
+      "en": "Dreamy"
+    },
+    {
+      "cn": "宁静",
+      "en": "Serenity"
+    },
+    {
+      "cn": "忧郁",
+      "en": "Melancholy"
+    },
+    {
+      "cn": "兴奋",
+      "en": "Excitement"
+    },
+    {
+      "cn": "神秘",
+      "en": "Mystery"
+    },
+    {
+      "cn": "浪漫",
+      "en": "Romantic"
+    },
+    {
+      "cn": "希望",
+      "en": "Hope"
+    },
+    {
+      "cn": "压抑",
+      "en": "Oppressive"
+    },
+    {
+      "cn": "神圣",
+      "en": "Sacred"
+    },
+    {
+      "cn": "荒诞",
+      "en": "Absurd"
+    },
+    {
+      "cn": "诗意",
+      "en": "Poetic"
+    },
+    {
+      "cn": "庄严",
+      "en": "Majestic"
+    },
+    {
+      "cn": "诡异",
+      "en": "Uncanny"
+    },
+    {
+      "cn": "空灵",
+      "en": "Ethereal"
+    },
+    {
+      "cn": "紧张",
+      "en": "Tension"
+    },
+    {
+      "cn": "希望",
+      "en": "Hope"
+    },
+    {
+      "cn": "庄严",
+      "en": "Majestic"
+    },
+    {
+      "cn": "诡异",
+      "en": "Uncanny"
+    },
+    {
+      "cn": "空灵",
+      "en": "Ethereal"
+    },
+    {
+      "cn": "紧张",
+      "en": "Tension"
+    },
+    {
+      "cn": "希望",
+      "en": "Hope"
+    },
+    {
+      "cn": "庄严",
+      "en": "Majestic"
+    },
+    {
+      "cn": "诗意",
+      "en": "Poetic"
+    },
+    {
+      "cn": "诡异",
+      "en": "Uncanny"
+    },
+    {
+      "cn": "空灵",
+      "en": "Ethereal"
+    }
+  ],
+  "艺术家风格": [
+    {
+      "cn": "抽象艺术家风格",
+      "en": "Abstract Artist Style"
+    },
+    {
+      "cn": "超现实主义艺术家风格",
+      "en": "Surrealist Artist Style"
+    },
+    {
+      "cn": "赛博朋克艺术家风格",
+      "en": "Cyberpunk Artist Style"
+    },
+    {
+      "cn": "低多边形艺术家风格",
+      "en": "Low-Poly Artist Style"
+    },
+    {
+      "cn": "媒体艺术家风格",
+      "en": "Media Artist Style"
+    },
+    {
+      "cn": "插画艺术家风格",
+      "en": "Illustration Artist Style"
+    },
+    {
+      "cn": "风景艺术家风格",
+      "en": "Landscape Artist Style"
+    },
+    {
+      "cn": "迷幻艺术家风格",
+      "en": "Psychedelic Artist Style"
+    },
+    {
+      "cn": "复古艺术家风格",
+      "en": "Retro Artist Style"
+    },
+    {
+      "cn": "动漫艺术家风格",
+      "en": "Anime Artist Style"
+    },
+    {
+      "cn": "现代极简主义艺术风格",
+      "en": "Modern Minimalist Artist Style"
+    },
+    {
+      "cn": "动态插画艺术风格",
+      "en": "Dynamic Illustration Artist Style"
+    },
+    {
+      "cn": "童话艺术家风格",
+      "en": "Fairy Tale Artist Style"
+    },
+    {
+      "cn": "未来主义艺术家风格",
+      "en": "Futuristic Artist Style"
+    },
+    {
+      "cn": "动物插画艺术家风格",
+      "en": "Animal Illustration Artist Style"
+    },
+    {
+      "cn": "迷你艺术家风格",
+      "en": "Miniature Artist Style"
+    },
+    {
+      "cn": "黑白艺术家风格",
+      "en": "Black and White Artist Style"
+    },
+    {
+      "cn": "数字拼贴艺术家风格",
+      "en": "Digital Collage Artist Style"
+    },
+    {
+      "cn": "幻想艺术家风格",
+      "en": "Fantasy Artist Style"
+    }
+  ]
+}
